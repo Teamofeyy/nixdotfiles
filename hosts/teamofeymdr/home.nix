@@ -5,5 +5,8 @@
     ../../modules/home-manager/features/desktop/session-restore.nix
   ];
 
-  home.packages = with pkgs; [docker-compose];
+  home.packages = with pkgs; [
+    docker-compose
+    onlyoffice-desktopeditors
+  ];
 }

@@ -32,10 +32,7 @@ in {
   home = {
     stateVersion = lib.mkDefault "22.05";
     sessionPath = ["$HOME/.local/bin"];
-    packages = with pkgs; [
-      bibata-cursors
-      libreoffice-fresh
-    ];
+    packages = [pkgs.bibata-cursors];
     sessionVariables = {
       XCURSOR_THEME = cursorTheme;
       XCURSOR_SIZE = toString cursorSize;

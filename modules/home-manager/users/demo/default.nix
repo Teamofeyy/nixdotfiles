@@ -1,11 +1,14 @@
-{options, ...}: {
+{options, pkgs, ...}: {
   imports = [
     ../shared
     ../../features/cli
     ../../features/desktop
   ];
 
-  home.stateVersion = "26.05";
+  home = {
+    packages = [pkgs.libreoffice-fresh];
+    stateVersion = "26.05";
+  };
 
   assertions = [
     {
