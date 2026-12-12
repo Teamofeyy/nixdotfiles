@@ -7,6 +7,7 @@
     inputs.niri.homeModules.config
     inputs.zen-browser.homeModules.default
     inputs.noctalia.homeModules.default
+    inputs.luciole.homeModules.default
     ./font.nix
     ./herdr.nix
     ./pavucontrol.nix
@@ -16,6 +17,7 @@
     ./zen-browser.nix
     ./vicinae.nix
     ./noctalia.nix
+    ./luciole.nix
     ./zed.nix
     ./telegram.nix
     ./tmux.nix
@@ -25,27 +27,15 @@
     #./opencodecl
   ];
   xdg = {
-    dataFile."applications/yazi.desktop".text = ''
-      [Desktop Entry]
-      Type=Application
-      Name=Yazi
-      GenericName=File Manager
-      Exec=alacritty -e yazi %f
-      Terminal=false
-      MimeType=inode/directory;
-      Categories=System;FileTools;FileManager;
-      NoDisplay=true
-    '';
-
     mimeApps = {
       enable = true;
 
       defaultApplications = {
-        "inode/directory" = ["yazi.desktop"];
+        "inode/directory" = ["dev.noctalia.luciole.desktop"];
       };
 
       associations.added = {
-        "inode/directory" = ["yazi.desktop"];
+        "inode/directory" = ["dev.noctalia.luciole.desktop"];
       };
     };
     mime.enable = true;

@@ -17,7 +17,7 @@ in {
     (spawn "Mod+Return" ["alacritty"])
     // (spawn "Mod+Shift+Return" ["herdr-app"])
     // (spawnWith "Mod+Space" {repeat = false;} ["vicinae" "toggle"])
-    // (spawn "Mod+E" ["alacritty" "-e" "yazi"])
+    // (spawn "Mod+E" ["luciole"])
     // (spawn "Mod+X" [noctaliaBin "msg" "panel-toggle" "control-center" "notifications"])
     // (spawn "Ctrl+Alt+L" [noctaliaBin "msg" "session" "lock"])
     // (spawn "Mod+Z" ["zeditor"])

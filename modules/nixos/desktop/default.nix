@@ -9,6 +9,8 @@
   fonts.packages = [pkgs.nerd-fonts.jetbrains-mono];
   networking.networkmanager.enable = true;
 
+  services.gvfs.enable = true;
+
   services.xserver.xkb = {
     layout = "us,ru";
     variant = ",";

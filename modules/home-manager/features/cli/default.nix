@@ -10,7 +10,6 @@
     ./git.nix
     ./ssh.nix
     ./nvim
-    ./yazi.nix
     ./spicetify.nix
   ];
 }
