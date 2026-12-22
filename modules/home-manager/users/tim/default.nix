@@ -12,6 +12,7 @@
     ./git.nix
     #./opencode.nix
     ./ssh.nix
+    ./kerberos.nix
     ./cliproxy.nix
   ];
 

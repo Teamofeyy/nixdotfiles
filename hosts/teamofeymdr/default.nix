@@ -1,4 +1,4 @@
-{...}: {
+{ pkgs, ...}: {
   imports = [
     ./hardware-configuration.nix
     ../../modules/nixos/common
@@ -25,6 +25,22 @@
       127.0.0.1 example.com
     '';
   };
+
+  security.krb5 = {
+    enable = true;
+    settings = {
+      libdefaults = {
+        default_realm = "MDRGL.OIS";
+        dns_lookup_kdc = true;
+        rdns = false;
+      };
+    };
+  };
+
+  environment.systemPackages = with pkgs; [
+    samba
+    glib.bin
+  ];
 
   system.stateVersion = "25.05";
 }
