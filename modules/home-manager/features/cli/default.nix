@@ -12,5 +12,6 @@
     ./nvim
     ./spicetify.nix
     ./pi.nix
+    ./opencode.nix
   ];
 }
