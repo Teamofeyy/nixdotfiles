@@ -9,7 +9,7 @@
       accessibility.ui_scale = 1.0;
 
       shell = {
-        font_family = "JetBrains Mono";
+        font_family = "sans-serif";
         time_format = "{:%H:%M}";
         date_format = "%a, %b %d";
         telemetry_enabled = false;
