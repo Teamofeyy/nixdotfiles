@@ -4,11 +4,6 @@
   noctaliaBin,
   ...
 }: {
-  spawn-at-startup = [
-    {argv = [noctaliaBin];}
-    {argv = ["lookapp"];}
-  ];
-
   xwayland-satellite = {
     enable = true;
     path = lib.getExe pkgs.xwayland-satellite;
