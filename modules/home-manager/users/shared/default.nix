@@ -38,6 +38,7 @@ in {
       XCURSOR_SIZE = toString cursorSize;
     };
     pointerCursor = {
+      enable = true;
       package = pkgs.bibata-cursors;
       name = cursorTheme;
       size = cursorSize;
