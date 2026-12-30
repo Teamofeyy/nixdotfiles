@@ -34,12 +34,4 @@ in {
 
     packages = [pkgs.home-manager];
   };
-
-  users.users.teamofey = {
-    isNormalUser = true;
-    shell = pkgs.fish;
-    extraGroups = userGroups;
-
-    packages = [pkgs.home-manager];
-  };
 }
