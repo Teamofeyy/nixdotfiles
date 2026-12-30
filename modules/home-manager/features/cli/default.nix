@@ -11,5 +11,6 @@
     ./ssh.nix
     ./nvim
     ./spicetify.nix
+    ./pi.nix
   ];
 }
